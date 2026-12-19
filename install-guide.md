@@ -97,16 +97,15 @@
   - uv (python)
   - FreeTDS
   - Azure-Cli
-  - AWS Cli
   - Power Shell
-  - Warp Terminal
   - Stern
+  - Rex Terminal
+  - colima
+  - docker
+  - docker-compose
 - Connection
-  - Postman
   - Redis Insight
   - Open Lens
-- Design
-  - draw.io
 - Note
   - Obsidian
   - CotEditor
@@ -114,15 +113,13 @@
   - Monitor Control
   - Dock Door
   - Bitwarden
-  - Spotif
+  - Spotify
   - Claude
   - Codex
   - Snapzy
 
 ### JetBrains Toolbox
 
-- IntelliJ IDEA
-- DataGrip
 - Android Studio
 
 ### 其他

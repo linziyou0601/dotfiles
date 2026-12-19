@@ -1,9 +1,14 @@
-tap "btwld/fvm", "https://github.com/btwld/homebrew-fvm.git"
 tap "dart-lang/dart", trusted: true
 tap "powershell/tap", trusted: true
 tap "theboredteam/boring-notch", "https://github.com/TheBoredTeam/homebrew-boring-notch", trusted: true
 # Microsoft Azure CLI 2.0
 brew "azure-cli"
+# Container runtimes on MacOS (and Linux) with minimal setup
+brew "colima"
+# Pack, ship and run any application as a lightweight container
+brew "docker"
+# Isolated development environments using Docker
+brew "docker-compose"
 # Libraries to talk to Microsoft SQL Server and Sybase databases
 brew "freetds"
 # Distributed revision control system
@@ -22,7 +27,7 @@ brew "uv"
 brew "zsh-completions"
 # Formula to install PowerShell
 brew "powershell/tap/powershell"
-# Desktop password and login vault
+# Open source desktop password manager with encrypted vault and autofilling
 cask "bitwarden"
 # Anthropic's official Claude AI desktop app
 cask "claude"
@@ -32,10 +37,9 @@ cask "coteditor"
 cask "dbeaver-community"
 # Window peeking utility app
 cask "dockdoor"
-# Online diagram software
-cask "drawio"
+# Cascadia Code patched with Nerd Fonts developer icons
 cask "font-caskaydia-cove-nerd-font"
-# GIT client
+# Git client
 cask "fork"
 # Homebrew's official GUI
 cask "homebrew-app"
@@ -45,16 +49,14 @@ cask "monitorcontrol"
 cask "obsidian"
 # Open source build of Lens Kubernetes IDE
 cask "openlens"
-# Collaboration platform for API development
-cask "postman"
 # GUI for streamlined Redis application development
 cask "redis-insight"
+# Terminal multiplexer with persistent sessions
+cask "rex-app"
 # Native screenshots, recording, annotation, and editing from the menu bar
 cask "snapzy"
 # Music streaming service
 cask "spotify"
-# Rust-based terminal
-cask "warp"
 # OpenJDK distribution from Azul
 cask "zulu"
 # OpenJDK distribution from Azul
